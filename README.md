@@ -31,7 +31,7 @@ Official implementation of **MAVA** (Team: `medical_image_insights_vl_eao`), **2
 ## Docker Image (Feature Extraction)
 
 The self-contained feature-extraction Docker image (`medical_image_insights_vl_eao:latest`) is publicly hosted at:
-- **Model / Docker Link:** `<替换为你的 Hugging Face 或 Docker Hub 链接>`
+- **Model / Docker Link:** https://huggingface.co/loliiipop/MAVA-medical-image-insights-vl-eao
 
 Load the Docker image (if downloaded as `.tar.gz`):
 ```bash
