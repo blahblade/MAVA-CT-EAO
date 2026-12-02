@@ -1,0 +1,7 @@
+torch>=2.0
+h5py
+numpy
+pandas
+scikit-learn
+scipy
+transformers>=4.38.2
